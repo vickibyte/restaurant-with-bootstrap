@@ -37,3 +37,17 @@ body {
     footer a:hover{
       text-decoration: underline;
     }
+
+.hero-section {
+  background: url('/src/images/top-view-vegetable-soup-with-meat-inside-plate-grey.jpg') center/cover no-repeat;
+  height: 50vh;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+footer {
+  font-size: 0.9rem;
+}
